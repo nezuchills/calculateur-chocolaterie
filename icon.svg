@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#4E2A1B"/>
+  <!-- Egg shape -->
+  <ellipse cx="256" cy="270" rx="120" ry="150" fill="#6B3A2A"/>
+  <ellipse cx="256" cy="270" rx="110" ry="140" fill="#8B5E3C"/>
+  <!-- Highlight -->
+  <ellipse cx="230" cy="220" rx="40" ry="60" fill="#A07050" opacity="0.6" transform="rotate(-15 230 220)"/>
+  <!-- Ribbon -->
+  <path d="M136 200 Q256 160 376 200 Q256 240 136 200Z" fill="#D4A843"/>
+  <!-- Bow -->
+  <path d="M240 180 Q256 140 272 180 Q256 170 240 180Z" fill="#D4A843"/>
+  <path d="M240 220 Q256 260 272 220 Q256 230 240 220Z" fill="#D4A843"/>
+  <circle cx="256" cy="200" r="8" fill="#F0D080"/>
+  <!-- Euro sign -->
+  <text x="256" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="80" font-weight="bold" fill="#FFF8F0" opacity="0.9">€</text>
+</svg>

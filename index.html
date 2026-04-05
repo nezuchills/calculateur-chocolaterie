@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#4E2A1B">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Calculateur Chocolaterie</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="icon.svg" alt="" width="40" height="40">
+            <h1>Chocolaterie</h1>
+        </div>
+        <p class="subtitle">Calculateur de prix — Pâques</p>
+    </header>
+
+    <main>
+        <section class="calculator">
+            <div class="input-group">
+                <label for="prixKilo">Prix au kilo</label>
+                <div class="input-wrapper">
+                    <input type="number" id="prixKilo" inputmode="decimal" placeholder="0.00" min="0" step="0.01">
+                    <span class="unit">€/kg</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="masse">Masse de la pièce</label>
+                <div class="input-wrapper">
+                    <input type="number" id="masse" inputmode="decimal" placeholder="0" min="0" step="1">
+                    <span class="unit">g</span>
+                </div>
+            </div>
+
+            <div class="result-card" id="resultCard">
+                <span class="result-label">Prix de la pièce</span>
+                <span class="result-value" id="resultat">—</span>
+            </div>
+
+            <div class="arrondi-group">
+                <label>Arrondi</label>
+                <div class="arrondi-options">
+                    <button class="arrondi-btn active" data-arrondi="0.01">Exact</button>
+                    <button class="arrondi-btn" data-arrondi="0.05">0.05€</button>
+                    <button class="arrondi-btn" data-arrondi="0.10">0.10€</button>
+                    <button class="arrondi-btn" data-arrondi="0.50">0.50€</button>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="btnAjouter" class="btn btn-primary" disabled>Ajouter à la liste</button>
+                <button id="btnEffacer" class="btn btn-secondary">Effacer</button>
+            </div>
+        </section>
+
+        <section class="history" id="historySection" style="display:none">
+            <div class="history-header">
+                <h2>Liste des pièces</h2>
+                <button id="btnViderListe" class="btn-text">Tout effacer</button>
+            </div>
+            <ul id="historyList"></ul>
+            <div class="history-total">
+                <span>Total</span>
+                <span id="totalPrix">0.00 €</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
